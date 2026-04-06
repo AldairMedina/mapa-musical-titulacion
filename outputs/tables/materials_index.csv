@@ -1,0 +1,21 @@
+﻿material,archivo,descripcion
+Mapa 2D base,/content/drive/MyDrive/Proyecto de titulación/results/song_map.png,Cartografía base del conjunto
+Mapa 2D etiquetado,/content/drive/MyDrive/Proyecto de titulación/results/song_map_all_labels.png,Cartografía con nombres de canciones
+Mapa 2D numerado,/content/drive/MyDrive/Proyecto de titulación/results/song_map_numbered.png,Cartografía con IDs para lectura limpia
+Leyenda del mapa,/content/drive/MyDrive/Proyecto de titulación/results/song_positions_legend.csv,Correspondencia entre map_id y canción
+Grafo de similitud,/content/drive/MyDrive/Proyecto de titulación/results/song_graph.png,Visualización base del grafo
+Aristas del grafo,/content/drive/MyDrive/Proyecto de titulación/results/similarity_edges.csv,Tabla de conexiones entre canciones
+Matriz X cruda,/content/drive/MyDrive/Proyecto de titulación/results/X_matrix_raw.csv,Representación vectorial original
+Matriz X escalada,/content/drive/MyDrive/Proyecto de titulación/results/X_matrix_scaled.csv,Representación vectorial estandarizada
+Inventario de features,/content/drive/MyDrive/Proyecto de titulación/results/X_feature_inventory.csv,Lista de variables y su grupo
+Forma de X,/content/drive/MyDrive/Proyecto de titulación/results/X_matrix_shape.json,Dimensiones N x d de la matriz
+Ranking de puentes,/content/drive/MyDrive/Proyecto de titulación/results/top_puentes.csv,Canciones ordenadas por betweenness
+Mapa enriquecido,/content/drive/MyDrive/Proyecto de titulación/results_rutas/song_map_enriquecido.csv,Mapa + perfiles humanos + títulos
+Vecinas cercanas,/content/drive/MyDrive/Proyecto de titulación/results_rutas/all_neighbors.csv,Top similares por canción
+Ruta mínima (tabla),/content/drive/MyDrive/Proyecto de titulación/results_rutas/selected_route_steps_minima.csv,Pasos de la ruta mínima
+Ruta humana (tabla),/content/drive/MyDrive/Proyecto de titulación/results_rutas/selected_route_steps_humana.csv,Pasos de la ruta humana
+Resumen de ruta,/content/drive/MyDrive/Proyecto de titulación/results_rutas/selected_route_summary.csv,Comparación entre ruta mínima y humana
+Ruta mínima (mapa),/content/drive/MyDrive/Proyecto de titulación/results_rutas/selected_route_map_minima.png,Ruta mínima dibujada en el mapa
+Ruta humana (mapa),/content/drive/MyDrive/Proyecto de titulación/results_rutas/selected_route_map.png,Ruta humana dibujada en el mapa
+Ruta mínima (grafo),/content/drive/MyDrive/Proyecto de titulación/results_rutas/selected_route_graph_minima.png,Ruta mínima dibujada en el grafo
+Ruta humana (grafo),/content/drive/MyDrive/Proyecto de titulación/results_rutas/selected_route_graph.png,Ruta humana dibujada en el grafo

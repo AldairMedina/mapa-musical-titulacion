@@ -1,0 +1,55 @@
+﻿song,display_title,artist,x,y,cluster,zona_mapa,perfil_tempo,perfil_energia,perfil_brillo,map_id
+Johnny Be Goode - Chuck Berry,Johnny Be Goode,Chuck Berry,0.6577584161839606,-3.0786663649270505,0,centro-abajo,rápido,alta,medio,1
+Iron Man - Black Sabbath,Iron Man,Black Sabbath,1.029620912112023,-0.7925290696579473,0,centro-medio,rápido,baja,medio,2
+Paranoid Android - Radiohead,Paranoid Android,Radiohead,2.100257033494638,-2.5290646486348516,0,centro-abajo,rápido,baja,brillante,3
+In The Mood - Glenn Miller,In The Mood,Glenn Miller,2.7124386411725294,-3.954459994301605,0,centro-abajo,rápido,alta,oscuro,4
+Cemetery Gates - Pantera,Cemetery Gates,Pantera,2.900243941535219,-3.191752325393148,0,centro-abajo,medio,baja,oscuro,5
+Cry for the Moon - Epica,Cry for the Moon,Epica,3.755808876324909,-4.343441964190423,0,derecha-abajo,rápido,baja,oscuro,6
+Strings Of Life - Rhythim is Rhythim,Strings Of Life,Rhythim is Rhythim,4.017772973279378,-0.6761497040231708,0,derecha-medio,rápido,media,oscuro,7
+Árboles Bajo el Mar - Mare Advertencia Lirika & Vivir Quintana,Árboles Bajo el Mar,Mare Advertencia Lirika & Vivir Quintana,4.553413953739736,-1.4638741460482243,0,derecha-medio,rápido,baja,oscuro,8
+Chéni (Miedo) - La Bruja de Texcoco,Chéni (Miedo),La Bruja de Texcoco,4.752269119305558,-1.6826235185399978,0,derecha-medio,medio,media,oscuro,9
+La Llorona - Chavela Vargas,La Llorona,Chavela Vargas,5.200095357600793,0.5257231368974099,0,derecha-medio,rápido,baja,oscuro,10
+Minnie the Moocher - Cab Calloway,Minnie the Moocher,Cab Calloway,5.461288213996643,-0.11243505170024566,0,derecha-medio,lento,baja,oscuro,11
+Feeling Good - Nina Simone,Feeling Good,Nina Simone,5.5881508654498635,1.003477932485619,0,derecha-medio,medio,baja,oscuro,12
+Laabe Muxhe - La Bruja de Texcoco,Laabe Muxhe,La Bruja de Texcoco,5.7975728447647805,-2.3506322459010627,0,derecha-abajo,medio,baja,oscuro,13
+Hasta Que Te Conocí - Juan Gabriel,Hasta Que Te Conocí,Juan Gabriel,6.9749069682791855,-1.0646164455057512,0,derecha-medio,rápido,baja,oscuro,14
+Cumbia del Olvido - Nicola Cruz,Cumbia del Olvido,Nicola Cruz,6.999224640647451,-4.147145766748464,0,derecha-abajo,rápido,baja,oscuro,15
+"Sing, Sing, Sing - Benny Goodman","Sing, Sing, Sing",Benny Goodman,7.201239189364128,-4.896222692677326,0,derecha-abajo,medio,baja,oscuro,16
+Gracias a la Vida - Mercedes Sosa,Gracias a la Vida,Mercedes Sosa,8.673042090140711,1.4468123445652263,0,derecha-medio,lento,baja,oscuro,17
+Rose Rouge - St Germain,Rose Rouge,St Germain,-5.644447276255926,-7.655727708718981,1,izquierda-abajo,medio,media,brillante,18
+The Bells - Jeff Mills,The Bells,Jeff Mills,-5.212337354596825,-3.496899109747748,1,izquierda-abajo,rápido,alta,medio,19
+Voodoo Mon Amour - Diablo Swing Orchestra,Voodoo Mon Amour,Diablo Swing Orchestra,-5.064699846893168,-2.4265495093239386,1,izquierda-abajo,lento,alta,brillante,20
+Love Dive - IVE,Love Dive,IVE,-4.621717325637332,0.5393149678068035,1,izquierda-medio,medio,alta,brillante,21
+Show Me Love - Robin S. & Karma Rodriguez,Show Me Love,Robin S. & Karma Rodriguez,-4.432874026427486,0.7789647422638459,1,izquierda-medio,medio,media,brillante,22
+Can You Feel It - Mr. Fingers,Can You Feel It,Mr. Fingers,-4.424196664970062,-0.5687547346729697,1,izquierda-medio,medio,alta,brillante,23
+Back in Black - ACDC,Back in Black,ACDC,-4.331571995733746,0.035687656299803965,1,izquierda-medio,lento,media,brillante,24
+Master of Puppets - Metallica,Master of Puppets,Metallica,-4.31658345414384,-4.032029875842398,1,izquierda-abajo,lento,media,brillante,25
+Army Of Me - Björk,Army Of Me,Björk,-4.306465384784387,-3.0229230216734444,1,izquierda-abajo,lento,media,medio,26
+King Kunta - Kendrick Lamar,King Kunta,Kendrick Lamar,-4.114093187703895,3.6322710196419665,1,izquierda-arriba,lento,media,medio,27
+Cuando la Muerte Se Viste de Gloria - Nostra Morte,Cuando la Muerte Se Viste de Gloria,Nostra Morte,-4.001782401249588,-4.228074314117146,1,izquierda-abajo,medio,alta,brillante,28
+Passin’ Me By - The Pharcyde,Passin’ Me By,The Pharcyde,-3.8525139191654336,-0.2306727868027142,1,izquierda-medio,lento,media,medio,29
+The Message - Grandmaster Flash & The Furious Five,The Message,Grandmaster Flash & The Furious Five,-3.6751406617881024,3.6868914911996504,1,izquierda-arriba,lento,media,brillante,30
+Du Hast -  Rammstein,Du Hast,Rammstein,-3.5912606628666506,0.5531676514262354,1,izquierda-medio,medio,media,brillante,31
+"Mi Amor Soy Yo - Zemmoa, Tessa Ia & Trans-X",Mi Amor Soy Yo,"Zemmoa, Tessa Ia & Trans-X",-3.2909836896852105,1.839239999640169,1,izquierda-medio,medio,alta,brillante,32
+Aquí no es así - Caifanes,Aquí no es así,Caifanes,-2.8612417070834075,-2.7733432323153777,1,centro-abajo,rápido,baja,brillante,33
+Inventadas y Modernas - Sailorfag,Inventadas y Modernas,Sailorfag,-2.838761468051309,2.10546247644302,1,centro-arriba,lento,media,brillante,34
+Music Sounds Better With You - Stardust,Music Sounds Better With You,Stardust,-2.3788283584640815,1.8703949403049753,1,centro-medio,medio,alta,oscuro,35
+Quimey Neuquén - Chancha Vía Circuito,Quimey Neuquén,Chancha Vía Circuito,-2.256648069208747,-1.494424490553994,1,centro-medio,lento,alta,oscuro,36
+Ghost Love Score - Nightwish,Ghost Love Score,Nightwish,-2.140546060775111,-5.2889144175359215,1,centro-abajo,rápido,alta,medio,37
+One More Time - Daft Punk,One More Time,Daft Punk,-2.0763870194154888,0.9444564238012664,1,centro-medio,medio,baja,brillante,38
+N.Y. State of Mind - Nas,N.Y. State of Mind,Nas,-1.759703169942764,0.1368441222035555,1,centro-medio,rápido,alta,medio,39
+Without Me - Eminem,Without Me,Eminem,-1.5487095849186088,4.654172767748319,1,centro-arriba,medio,alta,medio,40
+Rock It For Me - Caravan Palace,Rock It For Me,Caravan Palace,-1.3028498677190328,1.0532563985756058,1,centro-medio,lento,alta,medio,41
+Perrear Llorando - Sailorfag & Maire Wink,Perrear Llorando,Sailorfag & Maire Wink,-1.2040352520531188,3.444472714180709,1,centro-arriba,medio,media,brillante,42
+Oye Mujer - Raymix,Oye Mujer,Raymix,-1.039292085741748,1.2367336450651376,1,centro-medio,lento,media,medio,43
+Tú Eres La Razón (Electrocumbia Remake) - Raymix,Tú Eres La Razón (Electrocumbia Remake),Raymix,-0.5429916551710453,1.6848363912245097,1,centro-medio,lento,alta,brillante,44
+El Son de la Negra - Mariachi Vargas de Tecalitlán,El Son de la Negra,Mariachi Vargas de Tecalitlán,-0.43110267657672846,-2.8468777965806678,1,centro-abajo,rápido,media,medio,45
+Amiga Date Cuenta - Sailorfag & Cubebass,Amiga Date Cuenta,Sailorfag & Cubebass,-0.19082628969279167,0.9417770999237309,1,centro-medio,lento,baja,brillante,46
+Reggaeton Champagne - Bellakath & Dani Flow,Reggaeton Champagne,Bellakath & Dani Flow,-0.15420418784180917,6.354444826881837,1,centro-arriba,lento,media,oscuro,47
+It Don’t Mean a Thing (If It Ain’t Got That Swing) - Duke Ellington,It Don’t Mean a Thing (If It Ain’t Got That Swing),Duke Ellington,0.2053151212469678,3.043983361770466,1,centro-arriba,lento,baja,medio,48
+Fly Me To The Moon - Frank Sinatra,Fly Me To The Moon,Frank Sinatra,0.7569836400718297,0.9281784879840987,1,centro-medio,medio,baja,medio,49
+Super Shy - NewJeans,Super Shy,NewJeans,0.8914719496757414,5.2086688160039,1,centro-arriba,rápido,alta,medio,50
+Money - LISA,Money,LISA,1.4547145189718134,8.841844725150937,1,centro-arriba,rápido,media,brillante,51
+GATITA - Bellakath,GATITA,Bellakath,1.583057665742583,5.3860784760656415,1,centro-arriba,lento,alta,medio,52
+BIBI Vengeance - BIBI,BIBI Vengeance,BIBI,1.7764625297359145,5.461008106161286,1,centro-arriba,rápido,alta,medio,53
+Lone Digger - Caravan Palace,Lone Digger,Caravan Palace,2.5636858417210813,5.010640214418847,1,centro-arriba,medio,alta,oscuro,54

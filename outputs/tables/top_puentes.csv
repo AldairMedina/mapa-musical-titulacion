@@ -1,0 +1,11 @@
+﻿song,degree_centrality,closeness_centrality,betweenness_centrality,display_title,artist,cluster,zona_mapa,perfil_tempo,perfil_energia,perfil_brillo
+El Son de la Negra - Mariachi Vargas de Tecalitlán,0.18867924528301885,0.06871089195779125,0.1734397677793904,El Son de la Negra,Mariachi Vargas de Tecalitlán,1,centro-abajo,rápido,media,medio
+Fly Me To The Moon - Frank Sinatra,0.18867924528301885,0.06916659656749091,0.14658925979680695,Fly Me To The Moon,Frank Sinatra,1,centro-medio,medio,baja,medio
+N.Y. State of Mind - Nas,0.18867924528301885,0.0725448060338397,0.14078374455732945,N.Y. State of Mind,Nas,1,centro-medio,rápido,alta,medio
+Cemetery Gates - Pantera,0.2641509433962264,0.058918523070700814,0.11393323657474601,Cemetery Gates,Pantera,0,centro-abajo,medio,baja,oscuro
+Aquí no es así - Caifanes,0.22641509433962265,0.06509499357515333,0.11030478955007257,Aquí no es así,Caifanes,1,centro-abajo,rápido,baja,brillante
+"Mi Amor Soy Yo - Zemmoa, Tessa Ia & Trans-X",0.2641509433962264,0.06926699984518093,0.10449927431059507,Mi Amor Soy Yo,"Zemmoa, Tessa Ia & Trans-X",1,izquierda-medio,medio,alta,brillante
+It Don’t Mean a Thing (If It Ain’t Got That Swing) - Duke Ellington,0.16981132075471697,0.0645327107896447,0.09724238026124818,It Don’t Mean a Thing (If It Ain’t Got That Swing),Duke Ellington,1,centro-arriba,lento,baja,medio
+Oye Mujer - Raymix,0.20754716981132074,0.07002819835596687,0.08055152394775036,Oye Mujer,Raymix,1,centro-medio,lento,media,medio
+Voodoo Mon Amour - Diablo Swing Orchestra,0.22641509433962265,0.06332450545607571,0.05878084179970972,Voodoo Mon Amour,Diablo Swing Orchestra,1,izquierda-abajo,lento,alta,brillante
+La Llorona - Chavela Vargas,0.1320754716981132,0.05594848841300421,0.05370101596516691,La Llorona,Chavela Vargas,0,derecha-medio,rápido,baja,oscuro

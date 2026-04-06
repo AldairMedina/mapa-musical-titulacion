@@ -1,0 +1,3 @@
+﻿route_type,origin,destination,num_steps,num_intermediate_songs,total_distance,route_method,route_string
+ruta_minima,King Kunta - Kendrick Lamar,Money - LISA,4,2,23.539000030613003,shortest_path,"King Kunta - Kendrick Lamar -> Mi Amor Soy Yo - Zemmoa, Tessa Ia & Trans-X -> Perrear Llorando - Sailorfag & Maire Wink -> Money - LISA"
+ruta_humana,King Kunta - Kendrick Lamar,Money - LISA,4,2,23.539000030613003,ruta_minima_ya_tenia_intermedia,"King Kunta - Kendrick Lamar -> Mi Amor Soy Yo - Zemmoa, Tessa Ia & Trans-X -> Perrear Llorando - Sailorfag & Maire Wink -> Money - LISA"
